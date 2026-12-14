@@ -111,7 +111,7 @@ importers:
         version: 8.21.3(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       '@zccz14/ux':
         specifier: 0.6.1
-        version: 0.6.1(@base-ui/react@1.9.0(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(@types/react@19.2.14)(linkit-react-components@0.6.3(@base-ui/react@1.9.0(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(auth-mini-react-components@0.6.10(@types/react@19.2.14)(auth-mini@0.4.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(lucide-react@0.542.0(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react-router-dom@7.18.5(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(react@19.2.5)
+        version: 0.6.1(@base-ui/react@1.9.0(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(@types/react@19.2.14)(linkit-react-components@0.6.5(@base-ui/react@1.9.0(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(auth-mini-react-components@0.6.10(@types/react@19.2.14)(auth-mini@0.4.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(lucide-react@0.542.0(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react-router-dom@7.18.5(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(react@19.2.5)
       class-variance-authority:
         specifier: ^0.7.1
         version: 0.7.1
@@ -2822,6 +2822,7 @@ packages:
   dts-resolver@2.1.3:
     resolution: {integrity: sha512-bihc7jPC90VrosXNzK0LTE2cuLP6jr0Ro8jk+kMugHReJVLIpHz/xadeq3MhuwyO4TD4OA3L1Q8pBBFRc08Tsw==}
     engines: {node: '>=20.19.0'}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -3573,8 +3574,8 @@ packages:
   lines-and-columns@1.2.4:
     resolution: {integrity: sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==}
 
-  linkit-react-components@0.6.3:
-    resolution: {integrity: sha512-UJO1gVK8+DoVYzNJ5mSSF1V20ZQr7D7XvZuesuDvU/GgMgNVDuGz0qeANQMtK2qLXV4QrYDUpCifdvlNWQSeTA==}
+  linkit-react-components@0.6.5:
+    resolution: {integrity: sha512-aTnY9aRuV3BLpdR7mWnbbhYClh/jyNcWRTZQDhVsBcUaAsNcErplC/+j36rNrW/y1oq7AHZCXFhLMogpXZ92xg==}
     engines: {node: '>=20.10.0'}
     peerDependencies:
       '@base-ui/react': ^1.6.0
@@ -7263,11 +7264,11 @@ snapshots:
       convert-source-map: 2.0.0
       tinyrainbow: 3.1.0
 
-  '@zccz14/ux@0.6.1(@base-ui/react@1.9.0(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(@types/react@19.2.14)(linkit-react-components@0.6.3(@base-ui/react@1.9.0(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(auth-mini-react-components@0.6.10(@types/react@19.2.14)(auth-mini@0.4.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(lucide-react@0.542.0(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react-router-dom@7.18.5(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(react@19.2.5)':
+  '@zccz14/ux@0.6.1(@base-ui/react@1.9.0(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(@types/react@19.2.14)(linkit-react-components@0.6.5(@base-ui/react@1.9.0(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(auth-mini-react-components@0.6.10(@types/react@19.2.14)(auth-mini@0.4.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(lucide-react@0.542.0(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react-router-dom@7.18.5(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(react@19.2.5)':
     dependencies:
       '@base-ui/react': 1.9.0(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       katex: 0.16.47
-      linkit-react-components: 0.6.3(@base-ui/react@1.9.0(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(auth-mini-react-components@0.6.10(@types/react@19.2.14)(auth-mini@0.4.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(lucide-react@0.542.0(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
+      linkit-react-components: 0.6.5(@base-ui/react@1.9.0(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(auth-mini-react-components@0.6.10(@types/react@19.2.14)(auth-mini@0.4.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(lucide-react@0.542.0(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       mermaid: 11.17.2
       react: 19.2.5
       react-dom: 19.2.5(react@19.2.5)
@@ -8589,7 +8590,7 @@ snapshots:
 
   lines-and-columns@1.2.4: {}
 
-  linkit-react-components@0.6.3(@base-ui/react@1.9.0(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(auth-mini-react-components@0.6.10(@types/react@19.2.14)(auth-mini@0.4.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(lucide-react@0.542.0(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5):
+  linkit-react-components@0.6.5(@base-ui/react@1.9.0(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(auth-mini-react-components@0.6.10(@types/react@19.2.14)(auth-mini@0.4.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(lucide-react@0.542.0(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5):
     dependencies:
       '@base-ui/react': 1.9.0(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       auth-mini-react-components: 0.6.10(@types/react@19.2.14)(auth-mini@0.4.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
